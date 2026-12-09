@@ -384,11 +384,12 @@ def titulo_projetos():
 # ---------- 6. stack ----------
 def stack():
     W, H = 1000, 480
-    ids = "ts,js,react,nextjs,nodejs,php,laravel,vue,tailwind,python,postgres,prisma,vercel,git,github".split(",")
+    ids = "ts,js,cs,react,nextjs,nodejs,php,laravel,vue,tailwind,python,postgres,prisma,vercel,git,github".split(",")
     pasta = RAIZ / "tmp/icones"
     pasta.mkdir(parents=True, exist_ok=True)
     corpo = ""
-    tam, gap = 50, (W - 80 - 15 * 50) / 14
+    tam = 48
+    gap = (W - 80 - len(ids) * tam) / (len(ids) - 1)
     for i, n in enumerate(ids):
         f = pasta / f"{n}.svg"
         if not f.exists():
@@ -397,7 +398,7 @@ def stack():
         d = "data:image/svg+xml;base64," + base64.b64encode(f.read_bytes()).decode()
         x = 40 + i * (tam + gap)
         corpo += f'<g class="ic" style="animation-delay:{.2 + i * .06:.2f}s"><g class="on" style="animation-delay:{-i * .28:.2f}s"><image href="{d}" x="{x:.1f}" y="130" width="{tam}" height="{tam}"/></g></g>'
-    grupos = [("Desenvolvimento", ["TypeScript", "JavaScript", "React", "Next.js", "Node.js", "PHP", "Laravel", "Vue.js", "Tailwind CSS"], BABY),
+    grupos = [("Desenvolvimento", ["TypeScript", "JavaScript", "C#", "React", "Next.js", "Node.js", "PHP", "Laravel", "Vue.js", "Tailwind CSS"], BABY),
               ("Dados & BI", ["Power BI", "DAX", "SQL", "Python", "PostgreSQL", "Prisma", "Excel avançado", "VBA", "Analytics"], SNOW),
               ("IA & Automação", ["Agentes de IA", "LLMs", "WhatsApp Business API", "Automação de processos", "Integrações e APIs", "Instagram/Meta API"], BABY),
               ("Low-code & ERP", ["AppSheet", "Power Apps", "TOTVS", "Datasul", "Fluig", "PIMS"], SNOW)]
@@ -422,7 +423,7 @@ def stack():
     css += f"""@keyframes pop{{from{{opacity:0;transform:scale(.4)}}to{{opacity:1;transform:none}}}}
     @keyframes onda{{0%,100%{{transform:translateY(0)}}50%{{transform:translateY(-7px)}}}}
     .ic{{transform-box:fill-box;transform-origin:center;animation:pop .7s {EASE} both}}.on{{animation:onda 4.2s ease-in-out infinite}}.chip{{animation:sobe .7s {EASE} both}}"""
-    painel(W, H, "02 · Stack", ["Ferramentas do dia a dia."], corpo, css, defs, ("stack", "TypeScript, React, Next.js, Node.js, PHP, Laravel, Vue, Tailwind, Python, PostgreSQL, Prisma, Vercel, Git, Power BI, SQL, agentes de IA e automação"), forca=.25)
+    painel(W, H, "02 · Stack", ["Ferramentas do dia a dia."], corpo, css, defs, ("stack", "TypeScript, C#, React, Next.js, Node.js, PHP, Laravel, Vue, Tailwind, Python, PostgreSQL, Prisma, Vercel, Git, Power BI, SQL, agentes de IA e automação"), forca=.25)
 
 
 # O calendário de commits vira um jogo: o Steve (Minecraft) anda de picareta minerando cada quadradinho.

@@ -26,7 +26,7 @@ Uno a precisão de quem vive de BI e Analytics com a entrega de quem desenvolve 
 
 <br/>
 
-<img src="./assets/stack.svg" width="100%" alt="Stack: TypeScript, React, Next.js, Node.js, PHP, Laravel, Vue, Tailwind, Python, PostgreSQL, Prisma, Vercel, Git, Power BI, SQL, agentes de IA e automação" />
+<img src="./assets/stack.svg" width="100%" alt="Stack: TypeScript, C#, React, Next.js, Node.js, PHP, Laravel, Vue, Tailwind, Python, PostgreSQL, Prisma, Vercel, Git, Power BI, SQL, agentes de IA e automação" />
 
 <br/>
 
